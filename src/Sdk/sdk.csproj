@@ -23,7 +23,7 @@
         <PackageReference Include="Google.Protobuf" Version="3.36.2" />
         <PackageReference Include="Grpc" Version="2.46.6" />
         <PackageReference Include="Grpc.Net.Client" Version="2.85.0" />
-        <PackageReference Include="Polly" Version="8.9.0" />
+        <PackageReference Include="Polly" Version="8.9.1" />
         <PackageReference Include="ProtoValidate" Version="1.0.1" />
     </ItemGroup>
 </Project>
