@@ -2,8 +2,10 @@
 // SPDX-License-Identifier: Apache-2.0
 
 using System;
+using System.Threading;
 using System.Threading.Tasks;
 using Google.Protobuf;
+using Grpc.Core;
 
 namespace Cerbos.Sdk.Utility
 {
@@ -11,16 +13,32 @@ namespace Cerbos.Sdk.Utility
     {
         private static ProtoValidate.Validator _validator;
 
-        public static T Call<T>(IMessage request, Func<T> op)
+        public static TResponse Call<TRequest, TResponse>(
+            TRequest request,
+            Func<TRequest, TResponse> op
+        ) where TRequest : IMessage
         {
             Validate(request);
-            return op();
+            return op(request);
         }
 
-        public static async Task<T> CallAsync<T>(IMessage request, Func<Task<T>> op)
+        public static async Task<TResponse> CallAsync<TRequest, TResponse>(
+            TRequest request,
+            Func<TRequest, Task<TResponse>> op,
+            CancellationToken cancellationToken = default
+        ) where TRequest : IMessage
         {
+            cancellationToken.ThrowIfCancellationRequested();
             Validate(request);
-            return await op();
+
+            try
+            {
+                return await op(request).ConfigureAwait(false);
+            }
+            catch (RpcException e) when (e.StatusCode == StatusCode.Cancelled && cancellationToken.IsCancellationRequested)
+            {
+                throw new OperationCanceledException(e.Status.Detail, e, cancellationToken);
+            }
         }
 
         private static void Validate(IMessage message)

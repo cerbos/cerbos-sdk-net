@@ -13,13 +13,18 @@ namespace Cerbos.Sdk.Cloud.V1.Store
 
         public static void FromTrailers(string message, Metadata trailers)
         {
-            var statusBytes = trailers.Get(GrpcStatusDetailsBinTrailer).ValueBytes;
+            var statusBytes = trailers.Get(GrpcStatusDetailsBinTrailer)?.ValueBytes;
             if (statusBytes == null)
             {
                 return;
             }
 
             var status = Google.Rpc.Status.Parser.ParseFrom(statusBytes);
+            if (status.Details.Count == 0)
+            {
+                return;
+            }
+
             var details = status.Details[0];
             if (details == null)
             {
