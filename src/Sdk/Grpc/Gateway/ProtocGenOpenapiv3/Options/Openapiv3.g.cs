@@ -63,7 +63,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
             "ZW1haWwYAyABKAlSBWVtYWlsIl0KB0xpY2Vuc2USEgoEbmFtZRgBIAEoCVIE",
             "bmFtZRIgCgppZGVudGlmaWVyGAIgASgJSABSCmlkZW50aWZpZXISEgoDdXJs",
             "GAMgASgJSABSA3VybEIICgZzb3VyY2UiPAoGU2VydmVyEhAKA3VybBgBIAEo",
-            "CVIDdXJsEiAKC2Rlc2NyaXB0aW9uGAIgASgJUgtkZXNjcmlwdGlvbiLiBAoJ",
+            "CVIDdXJsEiAKC2Rlc2NyaXB0aW9uGAIgASgJUgtkZXNjcmlwdGlvbiKOBwoJ",
             "T3BlcmF0aW9uEhIKBHRhZ3MYASADKAlSBHRhZ3MSGAoHc3VtbWFyeRgCIAEo",
             "CVIHc3VtbWFyeRIgCgtkZXNjcmlwdGlvbhgDIAEoCVILZGVzY3JpcHRpb24S",
             "XAoNZXh0ZXJuYWxfZG9jcxgEIAEoCzI3LmdycGMuZ2F0ZXdheS5wcm90b2Nf",
@@ -75,61 +75,79 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
             "YXkucHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0aW9ucy5PcGVyYXRpb24uRXh0",
             "ZW5zaW9uc0VudHJ5UgpleHRlbnNpb25zEloKCHNlY3VyaXR5GAkgAygLMj4u",
             "Z3JwYy5nYXRld2F5LnByb3RvY19nZW5fb3BlbmFwaXYzLm9wdGlvbnMuU2Vj",
-            "dXJpdHlSZXF1aXJlbWVudFIIc2VjdXJpdHkaVQoPRXh0ZW5zaW9uc0VudHJ5",
-            "EhAKA2tleRgBIAEoCVIDa2V5EiwKBXZhbHVlGAIgASgLMhYuZ29vZ2xlLnBy",
-            "b3RvYnVmLlZhbHVlUgV2YWx1ZToCOAEimgIKBlNjaGVtYRIUCgV0aXRsZRgB",
-            "IAEoCVIFdGl0bGUSIAoLZGVzY3JpcHRpb24YAiABKAlSC2Rlc2NyaXB0aW9u",
-            "Eh4KCmRlcHJlY2F0ZWQYAyABKAhSCmRlcHJlY2F0ZWQSYQoKZXh0ZW5zaW9u",
-            "cxgEIAMoCzJBLmdycGMuZ2F0ZXdheS5wcm90b2NfZ2VuX29wZW5hcGl2My5v",
-            "cHRpb25zLlNjaGVtYS5FeHRlbnNpb25zRW50cnlSCmV4dGVuc2lvbnMaVQoP",
-            "RXh0ZW5zaW9uc0VudHJ5EhAKA2tleRgBIAEoCVIDa2V5EiwKBXZhbHVlGAIg",
-            "ASgLMhYuZ29vZ2xlLnByb3RvYnVmLlZhbHVlUgV2YWx1ZToCOAEiQgoMRXh0",
-            "ZXJuYWxEb2NzEiAKC2Rlc2NyaXB0aW9uGAEgASgJUgtkZXNjcmlwdGlvbhIQ",
-            "CgN1cmwYAiABKAlSA3VybCLQAgoDVGFnEhIKBG5hbWUYASABKAlSBG5hbWUS",
-            "IAoLZGVzY3JpcHRpb24YAiABKAlSC2Rlc2NyaXB0aW9uElwKDWV4dGVybmFs",
-            "X2RvY3MYAyABKAsyNy5ncnBjLmdhdGV3YXkucHJvdG9jX2dlbl9vcGVuYXBp",
-            "djMub3B0aW9ucy5FeHRlcm5hbERvY3NSDGV4dGVybmFsRG9jcxJeCgpleHRl",
-            "bnNpb25zGAQgAygLMj4uZ3JwYy5nYXRld2F5LnByb3RvY19nZW5fb3BlbmFw",
-            "aXYzLm9wdGlvbnMuVGFnLkV4dGVuc2lvbnNFbnRyeVIKZXh0ZW5zaW9ucxpV",
-            "Cg9FeHRlbnNpb25zRW50cnkSEAoDa2V5GAEgASgJUgNrZXkSLAoFdmFsdWUY",
-            "AiABKAsyFi5nb29nbGUucHJvdG9idWYuVmFsdWVSBXZhbHVlOgI4ASLmBAoO",
-            "U2VjdXJpdHlTY2hlbWUSUgoEdHlwZRgBIAEoDjI+LmdycGMuZ2F0ZXdheS5w",
-            "cm90b2NfZ2VuX29wZW5hcGl2My5vcHRpb25zLlNlY3VyaXR5U2NoZW1lLlR5",
-            "cGVSBHR5cGUSIAoLZGVzY3JpcHRpb24YAiABKAlSC2Rlc2NyaXB0aW9uEhIK",
-            "BG5hbWUYAyABKAlSBG5hbWUSTAoCaW4YBCABKA4yPC5ncnBjLmdhdGV3YXku",
-            "cHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0aW9ucy5TZWN1cml0eVNjaGVtZS5J",
-            "blICaW4SFgoGc2NoZW1lGAUgASgJUgZzY2hlbWUSIwoNYmVhcmVyX2Zvcm1h",
-            "dBgGIAEoCVIMYmVhcmVyRm9ybWF0EksKBWZsb3dzGAcgASgLMjUuZ3JwYy5n",
-            "YXRld2F5LnByb3RvY19nZW5fb3BlbmFwaXYzLm9wdGlvbnMuT0F1dGhGbG93",
-            "c1IFZmxvd3MSLQoTb3Blbl9pZF9jb25uZWN0X3VybBgIIAEoCVIQb3Blbklk",
-            "Q29ubmVjdFVybCJ9CgRUeXBlEhQKEFRZUEVfVU5TUEVDSUZJRUQQABIQCgxU",
-            "WVBFX0FQSV9LRVkQARINCglUWVBFX0hUVFAQAhITCg9UWVBFX01VVFVBTF9U",
-            "TFMQAxIPCgtUWVBFX09BVVRIMhAEEhgKFFRZUEVfT1BFTl9JRF9DT05ORUNU",
-            "EAUiRAoCSW4SEgoOSU5fVU5TUEVDSUZJRUQQABIMCghJTl9RVUVSWRABEg0K",
-            "CUlOX0hFQURFUhACEg0KCUlOX0NPT0tJRRADIvoCCgpPQXV0aEZsb3dzElAK",
-            "CGltcGxpY2l0GAEgASgLMjQuZ3JwYy5nYXRld2F5LnByb3RvY19nZW5fb3Bl",
-            "bmFwaXYzLm9wdGlvbnMuT0F1dGhGbG93UghpbXBsaWNpdBJQCghwYXNzd29y",
-            "ZBgCIAEoCzI0LmdycGMuZ2F0ZXdheS5wcm90b2NfZ2VuX29wZW5hcGl2My5v",
-            "cHRpb25zLk9BdXRoRmxvd1IIcGFzc3dvcmQSYwoSY2xpZW50X2NyZWRlbnRp",
-            "YWxzGAMgASgLMjQuZ3JwYy5nYXRld2F5LnByb3RvY19nZW5fb3BlbmFwaXYz",
-            "Lm9wdGlvbnMuT0F1dGhGbG93UhFjbGllbnRDcmVkZW50aWFscxJjChJhdXRo",
-            "b3JpemF0aW9uX2NvZGUYBCABKAsyNC5ncnBjLmdhdGV3YXkucHJvdG9jX2dl",
-            "bl9vcGVuYXBpdjMub3B0aW9ucy5PQXV0aEZsb3dSEWF1dGhvcml6YXRpb25D",
-            "b2RlIosCCglPQXV0aEZsb3cSKwoRYXV0aG9yaXphdGlvbl91cmwYASABKAlS",
-            "EGF1dGhvcml6YXRpb25VcmwSGwoJdG9rZW5fdXJsGAIgASgJUgh0b2tlblVy",
-            "bBIfCgtyZWZyZXNoX3VybBgDIAEoCVIKcmVmcmVzaFVybBJYCgZzY29wZXMY",
-            "BCADKAsyQC5ncnBjLmdhdGV3YXkucHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0",
-            "aW9ucy5PQXV0aEZsb3cuU2NvcGVzRW50cnlSBnNjb3Blcxo5CgtTY29wZXNF",
-            "bnRyeRIQCgNrZXkYASABKAlSA2tleRIUCgV2YWx1ZRgCIAEoCVIFdmFsdWU6",
-            "AjgBIqICChNTZWN1cml0eVJlcXVpcmVtZW50EmUKB3NjaGVtZXMYASADKAsy",
-            "Sy5ncnBjLmdhdGV3YXkucHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0aW9ucy5T",
-            "ZWN1cml0eVJlcXVpcmVtZW50LlNjaGVtZXNFbnRyeVIHc2NoZW1lcxogCgZT",
-            "Y29wZXMSFgoGc2NvcGVzGAEgAygJUgZzY29wZXMagQEKDFNjaGVtZXNFbnRy",
-            "eRIQCgNrZXkYASABKAlSA2tleRJbCgV2YWx1ZRgCIAEoCzJFLmdycGMuZ2F0",
-            "ZXdheS5wcm90b2NfZ2VuX29wZW5hcGl2My5vcHRpb25zLlNlY3VyaXR5UmVx",
-            "dWlyZW1lbnQuU2NvcGVzUgV2YWx1ZToCOAFCSFpGZ2l0aHViLmNvbS9ncnBj",
-            "LWVjb3N5c3RlbS9ncnBjLWdhdGV3YXkvdjIvcHJvdG9jLWdlbi1vcGVuYXBp",
-            "djMvb3B0aW9uc2IGcHJvdG8z"));
+            "dXJpdHlSZXF1aXJlbWVudFIIc2VjdXJpdHkSVAoKcGFyYW1ldGVycxgKIAMo",
+            "CzI0LmdycGMuZ2F0ZXdheS5wcm90b2NfZ2VuX29wZW5hcGl2My5vcHRpb25z",
+            "LlBhcmFtZXRlclIKcGFyYW1ldGVycxJhCglyZXNwb25zZXMYCyADKAsyQy5n",
+            "cnBjLmdhdGV3YXkucHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0aW9ucy5PcGVy",
+            "YXRpb24uUmVzcG9uc2VzRW50cnlSCXJlc3BvbnNlcxpVCg9FeHRlbnNpb25z",
+            "RW50cnkSEAoDa2V5GAEgASgJUgNrZXkSLAoFdmFsdWUYAiABKAsyFi5nb29n",
+            "bGUucHJvdG9idWYuVmFsdWVSBXZhbHVlOgI4ARpxCg5SZXNwb25zZXNFbnRy",
+            "eRIQCgNrZXkYASABKAlSA2tleRJJCgV2YWx1ZRgCIAEoCzIzLmdycGMuZ2F0",
+            "ZXdheS5wcm90b2NfZ2VuX29wZW5hcGl2My5vcHRpb25zLlJlc3BvbnNlUgV2",
+            "YWx1ZToCOAEiyQMKCVBhcmFtZXRlchISCgRuYW1lGAEgASgJUgRuYW1lEkcK",
+            "AmluGAIgASgOMjcuZ3JwYy5nYXRld2F5LnByb3RvY19nZW5fb3BlbmFwaXYz",
+            "Lm9wdGlvbnMuUGFyYW1ldGVyLkluUgJpbhIgCgtkZXNjcmlwdGlvbhgDIAEo",
+            "CVILZGVzY3JpcHRpb24SGgoIcmVxdWlyZWQYBCABKAhSCHJlcXVpcmVkEh4K",
+            "CmRlcHJlY2F0ZWQYBSABKAhSCmRlcHJlY2F0ZWQSTQoEdHlwZRgGIAEoDjI5",
+            "LmdycGMuZ2F0ZXdheS5wcm90b2NfZ2VuX29wZW5hcGl2My5vcHRpb25zLlBh",
+            "cmFtZXRlci5UeXBlUgR0eXBlEhYKBmZvcm1hdBgHIAEoCVIGZm9ybWF0IjYK",
+            "AkluEhIKDklOX1VOU1BFQ0lGSUVEEAASDQoJSU5fSEVBREVSEAESDQoJSU5f",
+            "Q09PS0lFEAIiYgoEVHlwZRIUChBUWVBFX1VOU1BFQ0lGSUVEEAASDwoLVFlQ",
+            "RV9TVFJJTkcQARIPCgtUWVBFX05VTUJFUhACEhAKDFRZUEVfSU5URUdFUhAD",
+            "EhAKDFRZUEVfQk9PTEVBThAEIkgKCFJlc3BvbnNlEiAKC2Rlc2NyaXB0aW9u",
+            "GAEgASgJUgtkZXNjcmlwdGlvbhIaCghtZXNzYWdlcxgCIAMoCVIIbWVzc2Fn",
+            "ZXMimgIKBlNjaGVtYRIUCgV0aXRsZRgBIAEoCVIFdGl0bGUSIAoLZGVzY3Jp",
+            "cHRpb24YAiABKAlSC2Rlc2NyaXB0aW9uEh4KCmRlcHJlY2F0ZWQYAyABKAhS",
+            "CmRlcHJlY2F0ZWQSYQoKZXh0ZW5zaW9ucxgEIAMoCzJBLmdycGMuZ2F0ZXdh",
+            "eS5wcm90b2NfZ2VuX29wZW5hcGl2My5vcHRpb25zLlNjaGVtYS5FeHRlbnNp",
+            "b25zRW50cnlSCmV4dGVuc2lvbnMaVQoPRXh0ZW5zaW9uc0VudHJ5EhAKA2tl",
+            "eRgBIAEoCVIDa2V5EiwKBXZhbHVlGAIgASgLMhYuZ29vZ2xlLnByb3RvYnVm",
+            "LlZhbHVlUgV2YWx1ZToCOAEiQgoMRXh0ZXJuYWxEb2NzEiAKC2Rlc2NyaXB0",
+            "aW9uGAEgASgJUgtkZXNjcmlwdGlvbhIQCgN1cmwYAiABKAlSA3VybCLQAgoD",
+            "VGFnEhIKBG5hbWUYASABKAlSBG5hbWUSIAoLZGVzY3JpcHRpb24YAiABKAlS",
+            "C2Rlc2NyaXB0aW9uElwKDWV4dGVybmFsX2RvY3MYAyABKAsyNy5ncnBjLmdh",
+            "dGV3YXkucHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0aW9ucy5FeHRlcm5hbERv",
+            "Y3NSDGV4dGVybmFsRG9jcxJeCgpleHRlbnNpb25zGAQgAygLMj4uZ3JwYy5n",
+            "YXRld2F5LnByb3RvY19nZW5fb3BlbmFwaXYzLm9wdGlvbnMuVGFnLkV4dGVu",
+            "c2lvbnNFbnRyeVIKZXh0ZW5zaW9ucxpVCg9FeHRlbnNpb25zRW50cnkSEAoD",
+            "a2V5GAEgASgJUgNrZXkSLAoFdmFsdWUYAiABKAsyFi5nb29nbGUucHJvdG9i",
+            "dWYuVmFsdWVSBXZhbHVlOgI4ASLmBAoOU2VjdXJpdHlTY2hlbWUSUgoEdHlw",
+            "ZRgBIAEoDjI+LmdycGMuZ2F0ZXdheS5wcm90b2NfZ2VuX29wZW5hcGl2My5v",
+            "cHRpb25zLlNlY3VyaXR5U2NoZW1lLlR5cGVSBHR5cGUSIAoLZGVzY3JpcHRp",
+            "b24YAiABKAlSC2Rlc2NyaXB0aW9uEhIKBG5hbWUYAyABKAlSBG5hbWUSTAoC",
+            "aW4YBCABKA4yPC5ncnBjLmdhdGV3YXkucHJvdG9jX2dlbl9vcGVuYXBpdjMu",
+            "b3B0aW9ucy5TZWN1cml0eVNjaGVtZS5JblICaW4SFgoGc2NoZW1lGAUgASgJ",
+            "UgZzY2hlbWUSIwoNYmVhcmVyX2Zvcm1hdBgGIAEoCVIMYmVhcmVyRm9ybWF0",
+            "EksKBWZsb3dzGAcgASgLMjUuZ3JwYy5nYXRld2F5LnByb3RvY19nZW5fb3Bl",
+            "bmFwaXYzLm9wdGlvbnMuT0F1dGhGbG93c1IFZmxvd3MSLQoTb3Blbl9pZF9j",
+            "b25uZWN0X3VybBgIIAEoCVIQb3BlbklkQ29ubmVjdFVybCJ9CgRUeXBlEhQK",
+            "EFRZUEVfVU5TUEVDSUZJRUQQABIQCgxUWVBFX0FQSV9LRVkQARINCglUWVBF",
+            "X0hUVFAQAhITCg9UWVBFX01VVFVBTF9UTFMQAxIPCgtUWVBFX09BVVRIMhAE",
+            "EhgKFFRZUEVfT1BFTl9JRF9DT05ORUNUEAUiRAoCSW4SEgoOSU5fVU5TUEVD",
+            "SUZJRUQQABIMCghJTl9RVUVSWRABEg0KCUlOX0hFQURFUhACEg0KCUlOX0NP",
+            "T0tJRRADIvoCCgpPQXV0aEZsb3dzElAKCGltcGxpY2l0GAEgASgLMjQuZ3Jw",
+            "Yy5nYXRld2F5LnByb3RvY19nZW5fb3BlbmFwaXYzLm9wdGlvbnMuT0F1dGhG",
+            "bG93UghpbXBsaWNpdBJQCghwYXNzd29yZBgCIAEoCzI0LmdycGMuZ2F0ZXdh",
+            "eS5wcm90b2NfZ2VuX29wZW5hcGl2My5vcHRpb25zLk9BdXRoRmxvd1IIcGFz",
+            "c3dvcmQSYwoSY2xpZW50X2NyZWRlbnRpYWxzGAMgASgLMjQuZ3JwYy5nYXRl",
+            "d2F5LnByb3RvY19nZW5fb3BlbmFwaXYzLm9wdGlvbnMuT0F1dGhGbG93UhFj",
+            "bGllbnRDcmVkZW50aWFscxJjChJhdXRob3JpemF0aW9uX2NvZGUYBCABKAsy",
+            "NC5ncnBjLmdhdGV3YXkucHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0aW9ucy5P",
+            "QXV0aEZsb3dSEWF1dGhvcml6YXRpb25Db2RlIosCCglPQXV0aEZsb3cSKwoR",
+            "YXV0aG9yaXphdGlvbl91cmwYASABKAlSEGF1dGhvcml6YXRpb25VcmwSGwoJ",
+            "dG9rZW5fdXJsGAIgASgJUgh0b2tlblVybBIfCgtyZWZyZXNoX3VybBgDIAEo",
+            "CVIKcmVmcmVzaFVybBJYCgZzY29wZXMYBCADKAsyQC5ncnBjLmdhdGV3YXku",
+            "cHJvdG9jX2dlbl9vcGVuYXBpdjMub3B0aW9ucy5PQXV0aEZsb3cuU2NvcGVz",
+            "RW50cnlSBnNjb3Blcxo5CgtTY29wZXNFbnRyeRIQCgNrZXkYASABKAlSA2tl",
+            "eRIUCgV2YWx1ZRgCIAEoCVIFdmFsdWU6AjgBIqICChNTZWN1cml0eVJlcXVp",
+            "cmVtZW50EmUKB3NjaGVtZXMYASADKAsySy5ncnBjLmdhdGV3YXkucHJvdG9j",
+            "X2dlbl9vcGVuYXBpdjMub3B0aW9ucy5TZWN1cml0eVJlcXVpcmVtZW50LlNj",
+            "aGVtZXNFbnRyeVIHc2NoZW1lcxogCgZTY29wZXMSFgoGc2NvcGVzGAEgAygJ",
+            "UgZzY29wZXMagQEKDFNjaGVtZXNFbnRyeRIQCgNrZXkYASABKAlSA2tleRJb",
+            "CgV2YWx1ZRgCIAEoCzJFLmdycGMuZ2F0ZXdheS5wcm90b2NfZ2VuX29wZW5h",
+            "cGl2My5vcHRpb25zLlNlY3VyaXR5UmVxdWlyZW1lbnQuU2NvcGVzUgV2YWx1",
+            "ZToCOAFCSFpGZ2l0aHViLmNvbS9ncnBjLWVjb3N5c3RlbS9ncnBjLWdhdGV3",
+            "YXkvdjIvcHJvdG9jLWdlbi1vcGVuYXBpdjMvb3B0aW9uc2IGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -139,7 +157,9 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
             new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Contact), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Contact.Parser, new[]{ "Name", "Url", "Email" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.License), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.License.Parser, new[]{ "Name", "Identifier", "Url" }, new[]{ "Source" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Server), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Server.Parser, new[]{ "Url", "Description" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Operation), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Operation.Parser, new[]{ "Tags", "Summary", "Description", "ExternalDocs", "OperationId", "Deprecated", "Servers", "Extensions", "Security" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Operation), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Operation.Parser, new[]{ "Tags", "Summary", "Description", "ExternalDocs", "OperationId", "Deprecated", "Servers", "Extensions", "Security", "Parameters", "Responses" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Parser, new[]{ "Name", "In", "Description", "Required", "Deprecated", "Type", "Format" }, null, new[]{ typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In), typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response.Parser, new[]{ "Description", "Messages" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Schema), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Schema.Parser, new[]{ "Title", "Description", "Deprecated", "Extensions" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.ExternalDocs), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.ExternalDocs.Parser, new[]{ "Description", "Url" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Tag), global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Tag.Parser, new[]{ "Name", "Description", "ExternalDocs", "Extensions" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
@@ -2243,6 +2263,8 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       servers_ = other.servers_.Clone();
       extensions_ = other.extensions_.Clone();
       security_ = other.security_.Clone();
+      parameters_ = other.parameters_.Clone();
+      responses_ = other.responses_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2400,6 +2422,45 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       get { return security_; }
     }
 
+    /// <summary>Field number for the "parameters" field.</summary>
+    public const int ParametersFieldNumber = 10;
+    private static readonly pb::FieldCodec<global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter> _repeated_parameters_codec
+        = pb::FieldCodec.ForMessage(82, global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Parser);
+    private readonly pbc::RepeatedField<global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter> parameters_ = new pbc::RepeatedField<global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter>();
+    /// <summary>
+    /// Header and cookie parameters added to the operation, after the path and
+    /// query parameters the generator derives from the HTTP binding and the
+    /// request message. Within one operation, a parameter is identified by its
+    /// `in` and `name`; header names are compared case-insensitively.
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#operationParameters
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter> Parameters {
+      get { return parameters_; }
+    }
+
+    /// <summary>Field number for the "responses" field.</summary>
+    public const int ResponsesFieldNumber = 11;
+    private static readonly pbc::MapField<string, global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response>.Codec _map_responses_codec
+        = new pbc::MapField<string, global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response.Parser), 90);
+    private readonly pbc::MapField<string, global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response> responses_ = new pbc::MapField<string, global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response>();
+    /// <summary>
+    /// Responses to document on this operation, keyed by HTTP status code
+    /// ("404"), status code range ("4XX") or "default". An entry replaces the
+    /// response the generator would produce for the same key, so "default"
+    /// replaces the generated google.rpc.Status error response and "200"
+    /// replaces the generated success response.
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#responses-object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::MapField<string, global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Response> Responses {
+      get { return responses_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -2424,6 +2485,8 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       if(!servers_.Equals(other.servers_)) return false;
       if (!Extensions.Equals(other.Extensions)) return false;
       if(!security_.Equals(other.security_)) return false;
+      if(!parameters_.Equals(other.parameters_)) return false;
+      if (!Responses.Equals(other.Responses)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2440,6 +2503,8 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       hash ^= servers_.GetHashCode();
       hash ^= Extensions.GetHashCode();
       hash ^= security_.GetHashCode();
+      hash ^= parameters_.GetHashCode();
+      hash ^= Responses.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2482,6 +2547,8 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       servers_.WriteTo(output, _repeated_servers_codec);
       extensions_.WriteTo(output, _map_extensions_codec);
       security_.WriteTo(output, _repeated_security_codec);
+      parameters_.WriteTo(output, _repeated_parameters_codec);
+      responses_.WriteTo(output, _map_responses_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2516,6 +2583,8 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       servers_.WriteTo(ref output, _repeated_servers_codec);
       extensions_.WriteTo(ref output, _map_extensions_codec);
       security_.WriteTo(ref output, _repeated_security_codec);
+      parameters_.WriteTo(ref output, _repeated_parameters_codec);
+      responses_.WriteTo(ref output, _map_responses_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2545,6 +2614,8 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       size += servers_.CalculateSize(_repeated_servers_codec);
       size += extensions_.CalculateSize(_map_extensions_codec);
       size += security_.CalculateSize(_repeated_security_codec);
+      size += parameters_.CalculateSize(_repeated_parameters_codec);
+      size += responses_.CalculateSize(_map_responses_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -2579,6 +2650,8 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
       servers_.Add(other.servers_);
       extensions_.MergeFrom(other.extensions_);
       security_.Add(other.security_);
+      parameters_.Add(other.parameters_);
+      responses_.MergeFrom(other.responses_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -2635,6 +2708,14 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
           }
           case 74: {
             security_.AddEntriesFrom(input, _repeated_security_codec);
+            break;
+          }
+          case 82: {
+            parameters_.AddEntriesFrom(input, _repeated_parameters_codec);
+            break;
+          }
+          case 90: {
+            responses_.AddEntriesFrom(input, _map_responses_codec);
             break;
           }
         }
@@ -2695,6 +2776,770 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
             security_.AddEntriesFrom(ref input, _repeated_security_codec);
             break;
           }
+          case 82: {
+            parameters_.AddEntriesFrom(ref input, _repeated_parameters_codec);
+            break;
+          }
+          case 90: {
+            responses_.AddEntriesFrom(ref input, _map_responses_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Parameter describes a single header or cookie parameter of an operation.
+  /// It only documents the parameter: by default the gateway forwards just the
+  /// permanent HTTP request headers to gRPC metadata, so any other header needs
+  /// `runtime.WithIncomingHeaderMatcher`.
+  ///
+  /// Spec: https://spec.openapis.org/oas/v3.1.0#parameter-object
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class Parameter : pb::IMessage<Parameter>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<Parameter> _parser = new pb::MessageParser<Parameter>(() => new Parameter());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<Parameter> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[7]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Parameter() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Parameter(Parameter other) : this() {
+      name_ = other.name_;
+      in_ = other.in_;
+      description_ = other.description_;
+      required_ = other.required_;
+      deprecated_ = other.deprecated_;
+      type_ = other.type_;
+      format_ = other.format_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Parameter Clone() {
+      return new Parameter(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// The name of the parameter. Required. Header names are compared
+    /// case-insensitively. A header named `Accept`, `Content-Type` or
+    /// `Authorization` is refused, since OpenAPI 3.1.0 says such a parameter
+    /// SHALL be ignored; describe authorization with `security`.
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#parameterName
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "in" field.</summary>
+    public const int InFieldNumber = 2;
+    private global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In in_ = global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In.Unspecified;
+    /// <summary>
+    /// The location of the parameter. Required.
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#parameterIn
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In In {
+      get { return in_; }
+      set {
+        in_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "description" field.</summary>
+    public const int DescriptionFieldNumber = 3;
+    private string description_ = "";
+    /// <summary>
+    /// A brief description of the parameter. CommonMark syntax MAY be used for
+    /// rich text representation.
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#parameterDescription
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Description {
+      get { return description_; }
+      set {
+        description_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "required" field.</summary>
+    public const int RequiredFieldNumber = 4;
+    private bool required_;
+    /// <summary>
+    /// Determines whether this parameter is mandatory.
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#parameterRequired
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Required {
+      get { return required_; }
+      set {
+        required_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "deprecated" field.</summary>
+    public const int DeprecatedFieldNumber = 5;
+    private bool deprecated_;
+    /// <summary>
+    /// Declares this parameter to be deprecated.
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#parameterDeprecated
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Deprecated {
+      get { return deprecated_; }
+      set {
+        deprecated_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 6;
+    private global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type type_ = global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type.Unspecified;
+    /// <summary>
+    /// The type of the parameter's schema. Defaults to string.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type Type {
+      get { return type_; }
+      set {
+        type_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "format" field.</summary>
+    public const int FormatFieldNumber = 7;
+    private string format_ = "";
+    /// <summary>
+    /// The format of the parameter's schema, for example "int64" or "uuid".
+    ///
+    /// See: https://spec.openapis.org/oas/v3.1.0#dataTypeFormat
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Format {
+      get { return format_; }
+      set {
+        format_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as Parameter);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(Parameter other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (In != other.In) return false;
+      if (Description != other.Description) return false;
+      if (Required != other.Required) return false;
+      if (Deprecated != other.Deprecated) return false;
+      if (Type != other.Type) return false;
+      if (Format != other.Format) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (In != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In.Unspecified) hash ^= In.GetHashCode();
+      if (Description.Length != 0) hash ^= Description.GetHashCode();
+      if (Required != false) hash ^= Required.GetHashCode();
+      if (Deprecated != false) hash ^= Deprecated.GetHashCode();
+      if (Type != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type.Unspecified) hash ^= Type.GetHashCode();
+      if (Format.Length != 0) hash ^= Format.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (In != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) In);
+      }
+      if (Description.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Description);
+      }
+      if (Required != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Required);
+      }
+      if (Deprecated != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(Deprecated);
+      }
+      if (Type != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type.Unspecified) {
+        output.WriteRawTag(48);
+        output.WriteEnum((int) Type);
+      }
+      if (Format.Length != 0) {
+        output.WriteRawTag(58);
+        output.WriteString(Format);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (In != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) In);
+      }
+      if (Description.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Description);
+      }
+      if (Required != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Required);
+      }
+      if (Deprecated != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(Deprecated);
+      }
+      if (Type != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type.Unspecified) {
+        output.WriteRawTag(48);
+        output.WriteEnum((int) Type);
+      }
+      if (Format.Length != 0) {
+        output.WriteRawTag(58);
+        output.WriteString(Format);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (In != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) In);
+      }
+      if (Description.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Description);
+      }
+      if (Required != false) {
+        size += 1 + 1;
+      }
+      if (Deprecated != false) {
+        size += 1 + 1;
+      }
+      if (Type != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
+      }
+      if (Format.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Format);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(Parameter other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.In != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In.Unspecified) {
+        In = other.In;
+      }
+      if (other.Description.Length != 0) {
+        Description = other.Description;
+      }
+      if (other.Required != false) {
+        Required = other.Required;
+      }
+      if (other.Deprecated != false) {
+        Deprecated = other.Deprecated;
+      }
+      if (other.Type != global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type.Unspecified) {
+        Type = other.Type;
+      }
+      if (other.Format.Length != 0) {
+        Format = other.Format;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 16: {
+            In = (global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            Description = input.ReadString();
+            break;
+          }
+          case 32: {
+            Required = input.ReadBool();
+            break;
+          }
+          case 40: {
+            Deprecated = input.ReadBool();
+            break;
+          }
+          case 48: {
+            Type = (global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type) input.ReadEnum();
+            break;
+          }
+          case 58: {
+            Format = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 16: {
+            In = (global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.In) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            Description = input.ReadString();
+            break;
+          }
+          case 32: {
+            Required = input.ReadBool();
+            break;
+          }
+          case 40: {
+            Deprecated = input.ReadBool();
+            break;
+          }
+          case 48: {
+            Type = (global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Parameter.Types.Type) input.ReadEnum();
+            break;
+          }
+          case 58: {
+            Format = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the Parameter message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The location of the parameter.
+      /// </summary>
+      public enum In {
+        /// <summary>
+        /// Not set. Setting `in` is required.
+        /// </summary>
+        [pbr::OriginalName("IN_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The parameter is sent as a request header.
+        /// </summary>
+        [pbr::OriginalName("IN_HEADER")] Header = 1,
+        /// <summary>
+        /// The parameter is sent as a cookie.
+        /// </summary>
+        [pbr::OriginalName("IN_COOKIE")] Cookie = 2,
+      }
+
+      /// <summary>
+      /// The primitive type of the parameter's schema.
+      /// </summary>
+      public enum Type {
+        /// <summary>
+        /// Not set. The parameter is rendered as a string.
+        /// </summary>
+        [pbr::OriginalName("TYPE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// A string.
+        /// </summary>
+        [pbr::OriginalName("TYPE_STRING")] String = 1,
+        /// <summary>
+        /// A number.
+        /// </summary>
+        [pbr::OriginalName("TYPE_NUMBER")] Number = 2,
+        /// <summary>
+        /// An integer.
+        /// </summary>
+        [pbr::OriginalName("TYPE_INTEGER")] Integer = 3,
+        /// <summary>
+        /// A boolean.
+        /// </summary>
+        [pbr::OriginalName("TYPE_BOOLEAN")] Boolean = 4,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// Response describes a single response of an operation.
+  ///
+  /// Spec: https://spec.openapis.org/oas/v3.1.0#response-object
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class Response : pb::IMessage<Response>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<Response> _parser = new pb::MessageParser<Response>(() => new Response());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<Response> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Response() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Response(Response other) : this() {
+      description_ = other.description_;
+      messages_ = other.messages_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Response Clone() {
+      return new Response(this);
+    }
+
+    /// <summary>Field number for the "description" field.</summary>
+    public const int DescriptionFieldNumber = 1;
+    private string description_ = "";
+    /// <summary>
+    /// A description of the response. CommonMark syntax MAY be used for rich
+    /// text representation. Required.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Description {
+      get { return description_; }
+      set {
+        description_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "messages" field.</summary>
+    public const int MessagesFieldNumber = 2;
+    private static readonly pb::FieldCodec<string> _repeated_messages_codec
+        = pb::FieldCodec.ForString(18);
+    private readonly pbc::RepeatedField<string> messages_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Fully qualified names of the proto messages the response body can hold,
+    /// for example "example.v1.NotFoundError". One message is referenced
+    /// directly; several are combined with `oneOf`. Leave empty for a response
+    /// without a body.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Messages {
+      get { return messages_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as Response);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(Response other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Description != other.Description) return false;
+      if(!messages_.Equals(other.messages_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Description.Length != 0) hash ^= Description.GetHashCode();
+      hash ^= messages_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Description.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Description);
+      }
+      messages_.WriteTo(output, _repeated_messages_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Description.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Description);
+      }
+      messages_.WriteTo(ref output, _repeated_messages_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Description.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Description);
+      }
+      size += messages_.CalculateSize(_repeated_messages_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(Response other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Description.Length != 0) {
+        Description = other.Description;
+      }
+      messages_.Add(other.messages_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Description = input.ReadString();
+            break;
+          }
+          case 18: {
+            messages_.AddEntriesFrom(input, _repeated_messages_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Description = input.ReadString();
+            break;
+          }
+          case 18: {
+            messages_.AddEntriesFrom(ref input, _repeated_messages_codec);
+            break;
+          }
         }
       }
     }
@@ -2728,7 +3573,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[7]; }
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3053,7 +3898,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[8]; }
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3302,7 +4147,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[9]; }
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3631,7 +4476,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[10]; }
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4209,7 +5054,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[11]; }
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4579,7 +5424,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[12]; }
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4907,7 +5752,7 @@ namespace Grpc.Gateway.ProtocGenOpenapiv3.Options {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[13]; }
+      get { return global::Grpc.Gateway.ProtocGenOpenapiv3.Options.Openapiv3Reflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
