@@ -36,7 +36,7 @@ jobs:
             8.0.x
 
       - name: Set up Buf
-        uses: cerbos/actions/install-tools@d175c743932636d403a72e9baf690c37da2963fa # main
+        uses: cerbos/actions/install-tools@c44e96f2fc96e490b4727d68dcb773ac64d3ee41 # main
         with:
           tools: buf
 
@@ -60,7 +60,7 @@ jobs:
           VERSION: ${{ github.ref_name }}
 
       - name: Check repo status
-        uses: cerbos/actions/check-repo-status@d175c743932636d403a72e9baf690c37da2963fa # main
+        uses: cerbos/actions/check-repo-status@c44e96f2fc96e490b4727d68dcb773ac64d3ee41 # main
 
       - name: Log in to NuGet
         id: nuget-login
