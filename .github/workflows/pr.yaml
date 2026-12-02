@@ -29,7 +29,7 @@ jobs:
           tools: buf
 
       - name: Setup Cerbos
-        uses: cerbos/cerbos-setup-action@ab70afd62087d1f879de6240f34100ce58bd9c4c # v1.9.17
+        uses: cerbos/cerbos-setup-action@8e92824aed81d8d0e6b3d373962018060a508d1b # v1.9.18
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           version: latest
