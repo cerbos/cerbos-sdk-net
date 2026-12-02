@@ -1,6 +1,7 @@
 // Copyright 2021-2026 Zenauth Ltd.
 // SPDX-License-Identifier: Apache-2.0
 
+using System.Threading;
 using System.Threading.Tasks;
 using Cerbos.Sdk.Request;
 using Cerbos.Sdk.Response;
@@ -27,287 +28,287 @@ namespace Cerbos.Sdk
 
         public AddOrUpdatePolicyResponse AddOrUpdatePolicy(AddOrUpdatePolicyRequest request, Metadata headers = null)
         {
-            var req = request.ToAddOrUpdatePolicyRequest();
-            return Utility.Rpc.Call(req, () =>
-                new AddOrUpdatePolicyResponse(
-                    CerbosAdminServiceClient.AddOrUpdatePolicy(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToAddOrUpdatePolicyRequest(),
+                (req) => new AddOrUpdatePolicyResponse(CerbosAdminServiceClient.AddOrUpdatePolicy(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<AddOrUpdatePolicyResponse> AddOrUpdatePolicyAsync(AddOrUpdatePolicyRequest request, Metadata headers = null)
+        public Task<AddOrUpdatePolicyResponse> AddOrUpdatePolicyAsync(AddOrUpdatePolicyRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToAddOrUpdatePolicyRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new AddOrUpdatePolicyResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToAddOrUpdatePolicyRequest(),
+                async (req) => new AddOrUpdatePolicyResponse(
                     await CerbosAdminServiceClient
-                        .AddOrUpdatePolicyAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .AddOrUpdatePolicyAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public AddOrUpdateSchemaResponse AddOrUpdateSchema(AddOrUpdateSchemaRequest request, Metadata headers = null)
         {
-            var req = request.ToAddOrUpdateSchemaRequest();
-            return Utility.Rpc.Call(req, () =>
-                new AddOrUpdateSchemaResponse(
-                    CerbosAdminServiceClient.AddOrUpdateSchema(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToAddOrUpdateSchemaRequest(),
+                (req) => new AddOrUpdateSchemaResponse(CerbosAdminServiceClient.AddOrUpdateSchema(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<AddOrUpdateSchemaResponse> AddOrUpdateSchemaAsync(AddOrUpdateSchemaRequest request, Metadata headers = null)
+        public Task<AddOrUpdateSchemaResponse> AddOrUpdateSchemaAsync(AddOrUpdateSchemaRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToAddOrUpdateSchemaRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new AddOrUpdateSchemaResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToAddOrUpdateSchemaRequest(),
+                async (req) => new AddOrUpdateSchemaResponse(
                     await CerbosAdminServiceClient
-                        .AddOrUpdateSchemaAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .AddOrUpdateSchemaAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public DeletePolicyResponse DeletePolicy(DeletePolicyRequest request, Metadata headers = null)
         {
-            var req = request.ToDeletePolicyRequest();
-            return Utility.Rpc.Call(req, () =>
-                new DeletePolicyResponse(
-                    CerbosAdminServiceClient.DeletePolicy(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToDeletePolicyRequest(),
+                (req) => new DeletePolicyResponse(CerbosAdminServiceClient.DeletePolicy(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<DeletePolicyResponse> DeletePolicyAsync(DeletePolicyRequest request, Metadata headers = null)
+        public Task<DeletePolicyResponse> DeletePolicyAsync(DeletePolicyRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToDeletePolicyRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new DeletePolicyResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToDeletePolicyRequest(),
+                async (req) => new DeletePolicyResponse(
                     await CerbosAdminServiceClient
-                        .DeletePolicyAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .DeletePolicyAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public DeleteSchemaResponse DeleteSchema(DeleteSchemaRequest request, Metadata headers = null)
         {
-            var req = request.ToDeleteSchemaRequest();
-            return Utility.Rpc.Call(req, () =>
-                new DeleteSchemaResponse(
-                    CerbosAdminServiceClient.DeleteSchema(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToDeleteSchemaRequest(),
+                (req) => new DeleteSchemaResponse(CerbosAdminServiceClient.DeleteSchema(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<DeleteSchemaResponse> DeleteSchemaAsync(DeleteSchemaRequest request, Metadata headers = null)
+        public Task<DeleteSchemaResponse> DeleteSchemaAsync(DeleteSchemaRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToDeleteSchemaRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new DeleteSchemaResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToDeleteSchemaRequest(),
+                async (req) => new DeleteSchemaResponse(
                     await CerbosAdminServiceClient
-                        .DeleteSchemaAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .DeleteSchemaAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public DisablePolicyResponse DisablePolicy(DisablePolicyRequest request, Metadata headers = null)
         {
-            var req = request.ToDisablePolicyRequest();
-            return Utility.Rpc.Call(req, () =>
-                new DisablePolicyResponse(
-                    CerbosAdminServiceClient.DisablePolicy(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToDisablePolicyRequest(),
+                (req) => new DisablePolicyResponse(CerbosAdminServiceClient.DisablePolicy(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<DisablePolicyResponse> DisablePolicyAsync(DisablePolicyRequest request, Metadata headers = null)
+        public Task<DisablePolicyResponse> DisablePolicyAsync(DisablePolicyRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToDisablePolicyRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new DisablePolicyResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToDisablePolicyRequest(),
+                async (req) => new DisablePolicyResponse(
                     await CerbosAdminServiceClient
-                        .DisablePolicyAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .DisablePolicyAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public EnablePolicyResponse EnablePolicy(EnablePolicyRequest request, Metadata headers = null)
         {
-            var req = request.ToEnablePolicyRequest();
-            return Utility.Rpc.Call(req, () =>
-                new EnablePolicyResponse(
-                    CerbosAdminServiceClient.EnablePolicy(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToEnablePolicyRequest(),
+                (req) => new EnablePolicyResponse(CerbosAdminServiceClient.EnablePolicy(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<EnablePolicyResponse> EnablePolicyAsync(EnablePolicyRequest request, Metadata headers = null)
+        public Task<EnablePolicyResponse> EnablePolicyAsync(EnablePolicyRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToEnablePolicyRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new EnablePolicyResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToEnablePolicyRequest(),
+                async (req) => new EnablePolicyResponse(
                     await CerbosAdminServiceClient
-                        .EnablePolicyAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .EnablePolicyAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public GetPolicyResponse GetPolicy(GetPolicyRequest request, Metadata headers = null)
         {
-            var req = request.ToGetPolicyRequest();
-            return Utility.Rpc.Call(req, () =>
-                new GetPolicyResponse(
-                    CerbosAdminServiceClient.GetPolicy(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToGetPolicyRequest(),
+                (req) => new GetPolicyResponse(CerbosAdminServiceClient.GetPolicy(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<GetPolicyResponse> GetPolicyAsync(GetPolicyRequest request, Metadata headers = null)
+        public Task<GetPolicyResponse> GetPolicyAsync(GetPolicyRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToGetPolicyRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new GetPolicyResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToGetPolicyRequest(),
+                async (req) => new GetPolicyResponse(
                     await CerbosAdminServiceClient
-                        .GetPolicyAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .GetPolicyAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public GetSchemaResponse GetSchema(GetSchemaRequest request, Metadata headers = null)
         {
-            var req = request.ToGetSchemaRequest();
-            return Utility.Rpc.Call(req, () =>
-                new GetSchemaResponse(
-                    CerbosAdminServiceClient.GetSchema(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToGetSchemaRequest(),
+                (req) => new GetSchemaResponse(CerbosAdminServiceClient.GetSchema(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<GetSchemaResponse> GetSchemaAsync(GetSchemaRequest request, Metadata headers = null)
+        public Task<GetSchemaResponse> GetSchemaAsync(GetSchemaRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToGetSchemaRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new GetSchemaResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToGetSchemaRequest(),
+                async (req) => new GetSchemaResponse(
                     await CerbosAdminServiceClient
-                        .GetSchemaAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .GetSchemaAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public InspectPoliciesResponse InspectPolicies(InspectPoliciesRequest request, Metadata headers = null)
         {
-            var req = request.ToInspectPoliciesRequest();
-            return Utility.Rpc.Call(req, () =>
-                new InspectPoliciesResponse(
-                    CerbosAdminServiceClient.InspectPolicies(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToInspectPoliciesRequest(),
+                (req) => new InspectPoliciesResponse(CerbosAdminServiceClient.InspectPolicies(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<InspectPoliciesResponse> InspectPoliciesAsync(InspectPoliciesRequest request, Metadata headers = null)
+        public Task<InspectPoliciesResponse> InspectPoliciesAsync(InspectPoliciesRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToInspectPoliciesRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new InspectPoliciesResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToInspectPoliciesRequest(),
+                async (req) => new InspectPoliciesResponse(
                     await CerbosAdminServiceClient
-                        .InspectPoliciesAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .InspectPoliciesAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public ListPoliciesResponse ListPolicies(ListPoliciesRequest request, Metadata headers = null)
         {
-            var req = request.ToListPoliciesRequest();
-            return Utility.Rpc.Call(req, () =>
-                new ListPoliciesResponse(
-                    CerbosAdminServiceClient.ListPolicies(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToListPoliciesRequest(),
+                (req) => new ListPoliciesResponse(CerbosAdminServiceClient.ListPolicies(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<ListPoliciesResponse> ListPoliciesAsync(ListPoliciesRequest request, Metadata headers = null)
+        public Task<ListPoliciesResponse> ListPoliciesAsync(ListPoliciesRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToListPoliciesRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new ListPoliciesResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToListPoliciesRequest(),
+                async (req) => new ListPoliciesResponse(
                     await CerbosAdminServiceClient
-                        .ListPoliciesAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .ListPoliciesAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public ListSchemasResponse ListSchemas(ListSchemasRequest request, Metadata headers = null)
         {
-            var req = request.ToListSchemasRequest();
-            return Utility.Rpc.Call(req, () =>
-                new ListSchemasResponse(
-                    CerbosAdminServiceClient.ListSchemas(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToListSchemasRequest(),
+                (req) => new ListSchemasResponse(CerbosAdminServiceClient.ListSchemas(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<ListSchemasResponse> ListSchemasAsync(ListSchemasRequest request, Metadata headers = null)
+        public Task<ListSchemasResponse> ListSchemasAsync(ListSchemasRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToListSchemasRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new ListSchemasResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToListSchemasRequest(),
+                async (req) => new ListSchemasResponse(
                     await CerbosAdminServiceClient
-                        .ListSchemasAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .ListSchemasAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public PurgeStoreRevisionsResponse PurgeStoreRevisions(PurgeStoreRevisionsRequest request, Metadata headers = null)
         {
-            var req = request.ToPurgeStoreRevisionsRequest();
-            return Utility.Rpc.Call(req, () =>
-                new PurgeStoreRevisionsResponse(
-                    CerbosAdminServiceClient.PurgeStoreRevisions(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToPurgeStoreRevisionsRequest(),
+                (req) => new PurgeStoreRevisionsResponse(CerbosAdminServiceClient.PurgeStoreRevisions(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<PurgeStoreRevisionsResponse> PurgeStoreRevisionsAsync(PurgeStoreRevisionsRequest request, Metadata headers = null)
+        public Task<PurgeStoreRevisionsResponse> PurgeStoreRevisionsAsync(PurgeStoreRevisionsRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToPurgeStoreRevisionsRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new PurgeStoreRevisionsResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToPurgeStoreRevisionsRequest(),
+                async (req) => new PurgeStoreRevisionsResponse(
                     await CerbosAdminServiceClient
-                        .PurgeStoreRevisionsAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .PurgeStoreRevisionsAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
         public ReloadStoreResponse ReloadStore(ReloadStoreRequest request, Metadata headers = null)
         {
-            var req = request.ToReloadStoreRequest();
-            return Utility.Rpc.Call(req, () =>
-                new ReloadStoreResponse(
-                    CerbosAdminServiceClient.ReloadStore(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToReloadStoreRequest(),
+                (req) => new ReloadStoreResponse(CerbosAdminServiceClient.ReloadStore(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
-        public Task<ReloadStoreResponse> ReloadStoreAsync(ReloadStoreRequest request, Metadata headers = null)
+        public Task<ReloadStoreResponse> ReloadStoreAsync(ReloadStoreRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToReloadStoreRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new ReloadStoreResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToReloadStoreRequest(),
+                async (req) => new ReloadStoreResponse(
                     await CerbosAdminServiceClient
-                        .ReloadStoreAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .ReloadStoreAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
     }

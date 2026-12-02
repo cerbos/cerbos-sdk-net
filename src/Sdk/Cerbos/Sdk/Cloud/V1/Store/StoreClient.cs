@@ -1,6 +1,7 @@
 // Copyright 2021-2026 Zenauth Ltd.
 // SPDX-License-Identifier: Apache-2.0
 
+using System.Threading;
 using System.Threading.Tasks;
 using Cerbos.Api.Cloud.V1.Store;
 using Grpc.Core;
@@ -10,13 +11,13 @@ namespace Cerbos.Sdk.Cloud.V1.Store
     public interface IStoreClient
     {
         GetFilesResponse GetFiles(GetFilesRequest request);
-        Task<GetFilesResponse> GetFilesAsync(GetFilesRequest request);
+        Task<GetFilesResponse> GetFilesAsync(GetFilesRequest request, CancellationToken cancellationToken = default);
         ListFilesResponse ListFiles(ListFilesRequest request);
-        Task<ListFilesResponse> ListFilesAsync(ListFilesRequest request);
+        Task<ListFilesResponse> ListFilesAsync(ListFilesRequest request, CancellationToken cancellationToken = default);
         ModifyFilesResponse ModifyFiles(ModifyFilesRequest request);
-        Task<ModifyFilesResponse> ModifyFilesAsync(ModifyFilesRequest request);
+        Task<ModifyFilesResponse> ModifyFilesAsync(ModifyFilesRequest request, CancellationToken cancellationToken = default);
         ReplaceFilesResponse ReplaceFiles(ReplaceFilesRequest request);
-        Task<ReplaceFilesResponse> ReplaceFilesAsync(ReplaceFilesRequest request);
+        Task<ReplaceFilesResponse> ReplaceFilesAsync(ReplaceFilesRequest request, CancellationToken cancellationToken = default);
     }
 
     /// <summary>
@@ -38,11 +39,9 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             {
                 return Resilience.Pipeline.Execute(() =>
                 {
-                    var req = request.ToGetFilesRequest();
-                    return Utility.Rpc.Call(req, () =>
-                        new GetFilesResponse(
-                            Client.GetFiles(req)
-                        )
+                    return Utility.Rpc.Call(
+                        request.ToGetFilesRequest(),
+                        (req) => new GetFilesResponse(Client.GetFiles(req))
                     );
                 });
             }
@@ -53,21 +52,23 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             }
         }
 
-        public Task<GetFilesResponse> GetFilesAsync(GetFilesRequest request)
+        public async Task<GetFilesResponse> GetFilesAsync(GetFilesRequest request, CancellationToken cancellationToken = default)
         {
             try
             {
-                return Resilience.Pipeline.ExecuteAsync(
-                    async (token) =>
-                    {
-                        var req = request.ToGetFilesRequest();
-                        return await Utility.Rpc.CallAsync(req, async () =>
-                            new GetFilesResponse(
-                                await Client.GetFilesAsync(req).ResponseAsync
-                            )
-                        );
-                    }
-                ).AsTask();
+                return await Resilience.Pipeline.ExecuteAsync(
+                    async (token) => await Utility.Rpc.CallAsync(
+                        request.ToGetFilesRequest(),
+                        async (req) => new GetFilesResponse(
+                            await Client
+                                .GetFilesAsync(req, cancellationToken: token)
+                                .ResponseAsync
+                                .ConfigureAwait(false)
+                        ),
+                        token
+                    ).ConfigureAwait(false),
+                    cancellationToken
+                ).ConfigureAwait(false);
             }
             catch (RpcException e)
             {
@@ -82,11 +83,9 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             {
                 return Resilience.Pipeline.Execute(() =>
                 {
-                    var req = request.ToListFilesRequest();
-                    return Utility.Rpc.Call(req, () =>
-                        new ListFilesResponse(
-                            Client.ListFiles(req)
-                        )
+                    return Utility.Rpc.Call(
+                        request.ToListFilesRequest(),
+                        (req) => new ListFilesResponse(Client.ListFiles(req))
                     );
                 });
             }
@@ -97,21 +96,23 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             }
         }
 
-        public Task<ListFilesResponse> ListFilesAsync(ListFilesRequest request)
+        public async Task<ListFilesResponse> ListFilesAsync(ListFilesRequest request, CancellationToken cancellationToken = default)
         {
             try
             {
-                return Resilience.Pipeline.ExecuteAsync(
-                    async (token) =>
-                    {
-                        var req = request.ToListFilesRequest();
-                        return await Utility.Rpc.CallAsync(req, async () =>
-                            new ListFilesResponse(
-                                await Client.ListFilesAsync(req).ResponseAsync
-                            )
-                        );
-                    }
-                ).AsTask();
+                return await Resilience.Pipeline.ExecuteAsync(
+                    async (token) => await Utility.Rpc.CallAsync(
+                        request.ToListFilesRequest(),
+                        async (req) => new ListFilesResponse(
+                            await Client
+                                .ListFilesAsync(req, cancellationToken: token)
+                                .ResponseAsync
+                                .ConfigureAwait(false)
+                        ),
+                        token
+                    ).ConfigureAwait(false),
+                    cancellationToken
+                ).ConfigureAwait(false);
             }
             catch (RpcException e)
             {
@@ -126,11 +127,9 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             {
                 return Resilience.Pipeline.Execute(() =>
                 {
-                    var req = request.ToModifyFilesRequest();
-                    return Utility.Rpc.Call(req, () =>
-                        new ModifyFilesResponse(
-                            Client.ModifyFiles(req)
-                        )
+                    return Utility.Rpc.Call(
+                        request.ToModifyFilesRequest(),
+                        (req) => new ModifyFilesResponse(Client.ModifyFiles(req))
                     );
                 });
             }
@@ -141,21 +140,23 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             }
         }
 
-        public Task<ModifyFilesResponse> ModifyFilesAsync(ModifyFilesRequest request)
+        public async Task<ModifyFilesResponse> ModifyFilesAsync(ModifyFilesRequest request, CancellationToken cancellationToken = default)
         {
             try
             {
-                return Resilience.Pipeline.ExecuteAsync(
-                    async (token) =>
-                    {
-                        var req = request.ToModifyFilesRequest();
-                        return await Utility.Rpc.CallAsync(req, async () =>
-                            new ModifyFilesResponse(
-                                await Client.ModifyFilesAsync(req).ResponseAsync
-                            )
-                        );
-                    }
-                ).AsTask();
+                return await Resilience.Pipeline.ExecuteAsync(
+                    async (token) => await Utility.Rpc.CallAsync(
+                        request.ToModifyFilesRequest(),
+                        async (req) => new ModifyFilesResponse(
+                            await Client
+                                .ModifyFilesAsync(req, cancellationToken: token)
+                                .ResponseAsync
+                                .ConfigureAwait(false)
+                        ),
+                        token
+                    ).ConfigureAwait(false),
+                    cancellationToken
+                ).ConfigureAwait(false);
             }
             catch (RpcException e)
             {
@@ -170,11 +171,9 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             {
                 return Resilience.Pipeline.Execute(() =>
                 {
-                    var req = request.ToReplaceFilesRequest();
-                    return Utility.Rpc.Call(req, () =>
-                        new ReplaceFilesResponse(
-                            Client.ReplaceFiles(req)
-                        )
+                    return Utility.Rpc.Call(
+                        request.ToReplaceFilesRequest(),
+                        (req) => new ReplaceFilesResponse(Client.ReplaceFiles(req))
                     );
                 });
             }
@@ -185,21 +184,23 @@ namespace Cerbos.Sdk.Cloud.V1.Store
             }
         }
 
-        public Task<ReplaceFilesResponse> ReplaceFilesAsync(ReplaceFilesRequest request)
+        public async Task<ReplaceFilesResponse> ReplaceFilesAsync(ReplaceFilesRequest request, CancellationToken cancellationToken = default)
         {
             try
             {
-                return Resilience.Pipeline.ExecuteAsync(
-                    async (token) =>
-                    {
-                        var req = request.ToReplaceFilesRequest();
-                        return await Utility.Rpc.CallAsync(req, async () =>
-                            new ReplaceFilesResponse(
-                                await Client.ReplaceFilesAsync(req).ResponseAsync
-                            )
-                        );
-                    }
-                ).AsTask();
+                return await Resilience.Pipeline.ExecuteAsync(
+                    async (token) => await Utility.Rpc.CallAsync(
+                        request.ToReplaceFilesRequest(),
+                        async (req) => new ReplaceFilesResponse(
+                            await Client
+                                .ReplaceFilesAsync(req, cancellationToken: token)
+                                .ResponseAsync
+                                .ConfigureAwait(false)
+                        ),
+                        token
+                    ).ConfigureAwait(false),
+                    cancellationToken
+                ).ConfigureAwait(false);
             }
             catch (RpcException e)
             {

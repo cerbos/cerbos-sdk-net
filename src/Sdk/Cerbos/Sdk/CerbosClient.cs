@@ -1,7 +1,7 @@
 // Copyright 2021-2026 Zenauth Ltd.
 // SPDX-License-Identifier: Apache-2.0
 
-using System;
+using System.Threading;
 using System.Threading.Tasks;
 using Cerbos.Sdk.Builder;
 using Cerbos.Sdk.Response;
@@ -36,48 +36,38 @@ namespace Cerbos.Sdk
         {
             try
             {
-                var req = request.ToHealthCheckRequest();
-                return Utility.Rpc.Call(req, () =>
-                    new HealthCheckResponse(
-                        HealthClient.Check(req, Utility.Metadata.Merge(_metadata, headers))
-                    )
+                return Utility.Rpc.Call(
+                    request.ToHealthCheckRequest(),
+                    (req) => new HealthCheckResponse(HealthClient.Check(req, Utility.Metadata.Merge(_metadata, headers)))
                 );
             }
-            catch (RpcException e)
+            catch (RpcException e) when (e.StatusCode == StatusCode.NotFound && request.Service == HealthCheckRequest.Types.Service.Admin)
             {
-                if (request.Service == HealthCheckRequest.Types.Service.Admin && e.StatusCode == StatusCode.NotFound)
-                {
-                    return new HealthCheckResponse(HealthCheckResponse.Types.ServiceStatus.Disabled);
-                }
-
-                throw;
+                return new HealthCheckResponse(HealthCheckResponse.Types.ServiceStatus.Disabled);
             }
         }
 
         /// <summary>
         /// Send an async request consisting of the service name to see if the service is up and running.
         /// </summary>
-        public Task<HealthCheckResponse> CheckHealthAsync(HealthCheckRequest request, Metadata headers = null)
+        public Task<HealthCheckResponse> CheckHealthAsync(HealthCheckRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
             try
             {
-                var req = request.ToHealthCheckRequest();
-                return Utility.Rpc.CallAsync(req, async () =>
-                    new HealthCheckResponse(
+                return Utility.Rpc.CallAsync(
+                    request.ToHealthCheckRequest(),
+                    async (req) => new HealthCheckResponse(
                         await HealthClient
-                            .CheckAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                            .CheckAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                             .ResponseAsync
-                    )
+                            .ConfigureAwait(false)
+                    ),
+                    cancellationToken
                 );
             }
-            catch (RpcException e)
+            catch (RpcException e) when (e.StatusCode == StatusCode.NotFound && request.Service == HealthCheckRequest.Types.Service.Admin)
             {
-                if (request.Service == HealthCheckRequest.Types.Service.Admin && e.StatusCode == StatusCode.NotFound)
-                {
-                    return Task.FromResult(new HealthCheckResponse(HealthCheckResponse.Types.ServiceStatus.Disabled));
-                }
-
-                throw;
+                return Task.FromResult(new HealthCheckResponse(HealthCheckResponse.Types.ServiceStatus.Disabled));
             }
         }
 
@@ -86,26 +76,26 @@ namespace Cerbos.Sdk
         /// </summary>
         public CheckResourcesResponse CheckResources(CheckResourcesRequest request, Metadata headers = null)
         {
-            var req = request.ToCheckResourcesRequest();
-            return Utility.Rpc.Call(req, () =>
-                new CheckResourcesResponse(
-                    CerbosServiceClient.CheckResources(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToCheckResourcesRequest(),
+                (req) => new CheckResourcesResponse(CerbosServiceClient.CheckResources(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
         /// <summary>
         /// Send an async request consisting of a principal, resource(s) & action(s) to see if the principal is authorized to do the action(s) on the resource(s).
         /// </summary>
-        public Task<CheckResourcesResponse> CheckResourcesAsync(CheckResourcesRequest request, Metadata headers = null)
+        public Task<CheckResourcesResponse> CheckResourcesAsync(CheckResourcesRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToCheckResourcesRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new CheckResourcesResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToCheckResourcesRequest(),
+                async (req) => new CheckResourcesResponse(
                     await CerbosServiceClient
-                        .CheckResourcesAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .CheckResourcesAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
 
@@ -114,26 +104,26 @@ namespace Cerbos.Sdk
         /// </summary>
         public PlanResourcesResponse PlanResources(PlanResourcesRequest request, Metadata headers = null)
         {
-            var req = request.ToPlanResourcesRequest();
-            return Utility.Rpc.Call(req, () =>
-                new PlanResourcesResponse(
-                    CerbosServiceClient.PlanResources(req, Utility.Metadata.Merge(_metadata, headers))
-                )
+            return Utility.Rpc.Call(
+                request.ToPlanResourcesRequest(),
+                (req) => new PlanResourcesResponse(CerbosServiceClient.PlanResources(req, Utility.Metadata.Merge(_metadata, headers)))
             );
         }
 
         /// <summary>
         /// Obtain a query plan for performing the given action on the given resource kind.
         /// </summary>
-        public Task<PlanResourcesResponse> PlanResourcesAsync(PlanResourcesRequest request, Metadata headers = null)
+        public Task<PlanResourcesResponse> PlanResourcesAsync(PlanResourcesRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
-            var req = request.ToPlanResourcesRequest();
-            return Utility.Rpc.CallAsync(req, async () =>
-                new PlanResourcesResponse(
+            return Utility.Rpc.CallAsync(
+                request.ToPlanResourcesRequest(),
+                async (req) => new PlanResourcesResponse(
                     await CerbosServiceClient
-                        .PlanResourcesAsync(req, Utility.Metadata.Merge(_metadata, headers))
+                        .PlanResourcesAsync(req, headers: Utility.Metadata.Merge(_metadata, headers), cancellationToken: cancellationToken)
                         .ResponseAsync
-                )
+                        .ConfigureAwait(false)
+                ),
+                cancellationToken
             );
         }
     }
