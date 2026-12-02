@@ -50,11 +50,11 @@ namespace Cerbos.Sdk
         /// <summary>
         /// Send an async request consisting of the service name to see if the service is up and running.
         /// </summary>
-        public Task<HealthCheckResponse> CheckHealthAsync(HealthCheckRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
+        public async Task<HealthCheckResponse> CheckHealthAsync(HealthCheckRequest request, Metadata headers = null, CancellationToken cancellationToken = default)
         {
             try
             {
-                return Utility.Rpc.CallAsync(
+                return await Utility.Rpc.CallAsync(
                     request.ToHealthCheckRequest(),
                     async (req) => new HealthCheckResponse(
                         await HealthClient
@@ -63,11 +63,11 @@ namespace Cerbos.Sdk
                             .ConfigureAwait(false)
                     ),
                     cancellationToken
-                );
+                ).ConfigureAwait(false);
             }
             catch (RpcException e) when (e.StatusCode == StatusCode.NotFound && request.Service == HealthCheckRequest.Types.Service.Admin)
             {
-                return Task.FromResult(new HealthCheckResponse(HealthCheckResponse.Types.ServiceStatus.Disabled));
+                return new HealthCheckResponse(HealthCheckResponse.Types.ServiceStatus.Disabled);
             }
         }
 
