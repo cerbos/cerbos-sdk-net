@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Buf
-        uses: cerbos/actions/install-tools@c44e96f2fc96e490b4727d68dcb773ac64d3ee41 # main
+        uses: cerbos/actions/install-tools@a26c3ce73160028a34d748be84aca02d358b702c # main
         with:
           tools: buf
 
@@ -43,7 +43,7 @@ jobs:
           target: Build
 
       - name: Check repo status
-        uses: cerbos/actions/check-repo-status@c44e96f2fc96e490b4727d68dcb773ac64d3ee41 # main
+        uses: cerbos/actions/check-repo-status@a26c3ce73160028a34d748be84aca02d358b702c # main
 
       - name: Run the test script
         uses: cake-build/cake-action@f76b70bb73991d6556ec0773b057e6c28772c41b # v4.0.0
